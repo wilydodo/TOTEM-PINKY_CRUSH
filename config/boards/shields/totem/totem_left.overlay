@@ -4,6 +4,11 @@
  * SPDX-License-Identifier: MIT
  */
 
+
+#define battery 95
+/*기본값: 100
+만약 배터리 완충시 값이 100보다 작을 경우 위 값을 해당 배터리 %로 바꾸기*/
+
 #include "totem.dtsi"
 
 &kscan0 {
@@ -20,6 +25,6 @@
     compatible = "zmk,battery-voltage-divider";
     io-channels = <&adc 7>;
     power-gpios = <&gpio0 14 (GPIO_OPEN_DRAIN | GPIO_ACTIVE_LOW)>;
-    output-ohms = <484500>;
-    full-ohms = <(1000000 + 484500)>;
+    output-ohms = <(battery*510000/100)>;
+    full-ohms = <(1000000 + battery*510000/100)>;
 };
