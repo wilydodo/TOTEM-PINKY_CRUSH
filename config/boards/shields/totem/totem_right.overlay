@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: MIT
  */
 
-#define battery 100
+#define battery 92
 /*기본값: 100
 만약 배터리 완충시 값이 100보다 작을 경우 위 값을 해당 배터리 %로 바꾸기*/
 
