@@ -86,7 +86,7 @@
         Main {
             bindings = <
         &kp Q        &kp W           &kp E           &kp R             &kp T        &kp Y        &kp U              &kp I            &kp O            &kp P
-        &hm LEFT_SHIFT A &hm LEFT_ALT S  &hm LEFT_GUI D  &hm LEFT_CONTROL F &kp G        &kp H        &hm LEFT_CONTROL J &hm RIGHT_GUI K  &hm RIGHT_ALT L  &hm RIGHT_SHIFT SEMI
+        &hm LEFT_CONTROL A &hm LEFT_ALT S  &hm LEFT_GUI D  &hm LEFT_SHIFT F   &kp G        &kp H        &hm RIGHT_SHIFT J  &hm RIGHT_GUI K  &hm RIGHT_ALT L  &hm LEFT_CONTROL SEMI
         &kp Z        &kp X           &kp C           &kp V             &kp B        &kp N        &kp M              &kp COMMA        &kp DOT          &kp FSLH     
                                      &kp DELETE      &space            &kp SPACE    &kp BACKSPACE &back              &lt 2 RETURN
             >;
@@ -97,7 +97,7 @@
         Num {
             bindings = <
        &kp GRAVE  &none   &none   &none       &kp LBKT          &kp RBKT  &none   &none   &kp MINUS  &kp EQUAL
-       &hm LEFT_SHIFT N1   &hm LEFT_ALT N2 &hm LEFT_GUI N3 &mt LEFT_CONTROL N4 &kp N5            &kp N6    &hm LEFT_CONTROL N7 &mt LEFT_GUI N8 &hm RIGHT_ALT N9 &hm RIGHT_SHIFT N0
+       &hm LEFT_CONTROL N1 &hm LEFT_ALT N2 &hm LEFT_GUI N3 &mt LEFT_SHIFT N4   &kp N5            &kp N6    &hm RIGHT_SHIFT N7  &mt LEFT_GUI N8 &hm RIGHT_ALT N9 &hm LEFT_CONTROL N0
        &none      &none   &none   &none       &none             &none     &none   &none   &none      &kp BSLH
                           &none   &kp DELETE  &kp LEFT_SHIFT    &none     &none   &none
             >;
