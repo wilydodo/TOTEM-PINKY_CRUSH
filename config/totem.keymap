@@ -55,13 +55,13 @@
             label = "BACK";
             #binding-cells = <0>;
             bindings = <&kp BACKSPACE>, <&mo 3>;
-            tapping-term-ms = <100>;
+            tapping-term-ms = <139>;
         };
 
         space: space {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <100>;
+            tapping-term-ms = <139>;
             bindings = <&kp SPACE>, <&mo 1>;
         };
     };
