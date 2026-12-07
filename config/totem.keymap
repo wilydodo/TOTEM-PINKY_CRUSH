@@ -55,13 +55,13 @@
             label = "BACK";
             #binding-cells = <0>;
             bindings = <&kp BACKSPACE>, <&mo 3>;
-            tapping-term-ms = <139>;
+            tapping-term-ms = <149>;
         };
 
         space: space {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            tapping-term-ms = <139>;
+            tapping-term-ms = <149>;
             bindings = <&kp SPACE>, <&mo 1>;
         };
     };
@@ -110,7 +110,7 @@
        &none      &none     &none     &none      &none          &kp PG_UP        &kp F1  &kp F2          &kp F3   &kp F4
        &kp LCTRL  &kp LALT  &kp LGUI  &kp LSHFT  &kp HOME       &kp PRINTSCREEN  &kp F5  &kp F6          &kp F7   &kp F8
        &none      &none     &none     &none      &none          &kp PAGE_DOWN    &kp F9  &kp F10         &kp F11  &kp F12 
-                            &none     &none      &lt 0 SPACE    &none            &none   &bt BT_CLR_ALL
+                            &none     &none      &kp SPACE      &bt BT_CLR_ALL   &studio_unlock &none
             >;
 
             label = "Fun";
