@@ -97,7 +97,7 @@
         Num {
             bindings = <
        &kp GRAVE  &none   &none   &none       &kp LBKT          &kp RBKT  &none   &none   &kp MINUS  &kp EQUAL
-       &hm LEFT_CONTROL N1 &hm LEFT_ALT N2 &hm LEFT_GUI N3 &mt LEFT_SHIFT N4 &kp N5            &kp N6    &hm RIGHT_SHIFT N7 &mt LEFT_GUI N8 &hm RIGHT_ALT N9 &hm LEFT_CONTROL N0
+       &hm LEFT_SHIFT N1   &hm LEFT_ALT N2 &hm LEFT_GUI N3 &mt LEFT_CONTROL N4 &kp N5            &kp N6    &hm LEFT_CONTROL N7 &mt LEFT_GUI N8 &hm RIGHT_ALT N9 &hm RIGHT_SHIFT N0
        &none      &none   &none   &none       &none             &none     &none   &none   &none      &kp BSLH
                           &none   &kp DELETE  &kp LEFT_SHIFT    &none     &none   &none
             >;
