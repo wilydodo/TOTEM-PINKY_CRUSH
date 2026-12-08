@@ -70,6 +70,30 @@
             bindings = <&kp TAB>;
             key-positions = <10 11>;
         };
+
+        combo_msc_scrl_up {
+            timeout-ms = <10000>;
+            bindings = <&msc SCRL_UP>;
+            key-positions = <17 31>;
+            layers = <3>;
+            slow-release;
+        };
+
+        combo_mmv_move_down {
+            timeout-ms = <10000>;
+            bindings = <&mmv MOVE_DOWN>;
+            key-positions = <27 31>;
+            layers = <3>;
+            slow-release;
+        };
+
+        combo_msc_scrl_right {
+            timeout-ms = <10000>;
+            bindings = <&msc SCRL_RIGHT>;
+            key-positions = <18 31>;
+            layers = <3>;
+            slow-release;
+        };
     };
 
     keymap {
