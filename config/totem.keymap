@@ -64,15 +64,17 @@
         grave {
             bindings = <&hm ESC GRAVE>;
             key-positions = <0 1>;
+            layers = <0 1 2>;
         };
 
         tab {
             bindings = <&kp TAB>;
             key-positions = <10 11>;
+            layers = <0 1 2>;
         };
 
         combo_msc_scrl_up {
-            timeout-ms = <10000>;
+            timeout-ms = <50>;
             bindings = <&msc SCRL_UP>;
             key-positions = <17 31>;
             layers = <3>;
@@ -80,7 +82,7 @@
         };
 
         combo_mmv_move_down {
-            timeout-ms = <10000>;
+            timeout-ms = <50>;
             bindings = <&mmv MOVE_DOWN>;
             key-positions = <27 31>;
             layers = <3>;
@@ -88,9 +90,22 @@
         };
 
         combo_msc_scrl_right {
-            timeout-ms = <10000>;
+            timeout-ms = <50>;
             bindings = <&msc SCRL_RIGHT>;
             key-positions = <18 31>;
+            layers = <3>;
+            slow-release;
+        };
+
+        combo_b {
+            bindings = <&kp B>;
+            key-positions = <25 26>;
+            layers = <0>;
+        };
+
+        combo_msc_scrl_left {
+            bindings = <&msc SCRL_LEFT>;
+            key-positions = <16 31>;
             layers = <3>;
             slow-release;
         };
