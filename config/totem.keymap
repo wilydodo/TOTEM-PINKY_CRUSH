@@ -73,41 +73,10 @@
             layers = <0 1 2>;
         };
 
-        combo_msc_scrl_up {
-            timeout-ms = <50>;
-            bindings = <&msc SCRL_UP>;
-            key-positions = <17 31>;
-            layers = <3>;
-            slow-release;
-        };
-
-        combo_mmv_move_down {
-            timeout-ms = <50>;
-            bindings = <&mmv MOVE_DOWN>;
-            key-positions = <27 31>;
-            layers = <3>;
-            slow-release;
-        };
-
-        combo_msc_scrl_right {
-            timeout-ms = <50>;
-            bindings = <&msc SCRL_RIGHT>;
-            key-positions = <18 31>;
-            layers = <3>;
-            slow-release;
-        };
-
         combo_b {
             bindings = <&kp B>;
             key-positions = <25 26>;
             layers = <0>;
-        };
-
-        combo_msc_scrl_left {
-            bindings = <&msc SCRL_LEFT>;
-            key-positions = <16 31>;
-            layers = <3>;
-            slow-release;
         };
     };
 
@@ -156,6 +125,17 @@
             >;
 
             label = "Nav";
+        };
+
+        nav2 {
+            bindings = <
+       &trans &trans     &trans     &trans     &trans   &trans &trans          &trans          &trans           &trans
+       &trans &trans     &trans     &trans     &trans   &trans &msc SCRL_LEFT  &msc SCRL_UP    &msc SCRL_RIGHT  &trans
+       &trans &trans     &trans     &trans     &trans   &trans &trans          &msc SCRL_DOWN  &trans           &trans
+                         &trans     &trans     &trans   &trans &trans          &trans
+            >;
+
+            display-name = "Nav2";
         };
     };
 
