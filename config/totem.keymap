@@ -45,17 +45,9 @@
             #binding-cells = <2>;
             flavor = "tap-preferred";
             tapping-term-ms = <250>;
-            quick-tap-ms = <125>;
+            quick-tap-ms = <170>;
             global-quick-tap;
             bindings = <&kp>, <&kp>;
-        };
-
-        back: back {
-            compatible = "zmk,behavior-tap-dance";
-            label = "BACK";
-            #binding-cells = <0>;
-            bindings = <&kp BACKSPACE>, <&mo 3>;
-            tapping-term-ms = <166>;
         };
 
         space: space {
@@ -98,7 +90,7 @@
             bindings = <
        &kp GRAVE  &none   &none   &none       &kp LBKT          &kp RBKT  &none   &none   &kp MINUS  &kp EQUAL
        &hm LEFT_CONTROL N1 &hm LEFT_ALT N2 &hm LEFT_GUI N3 &mt LEFT_SHIFT N4   &kp N5            &kp N6    &hm RIGHT_SHIFT N7  &mt LEFT_GUI N8 &hm RIGHT_ALT N9 &hm LEFT_CONTROL N0
-       &none      &none   &none   &none       &none             &none     &none   &none   &none      &kp BSLH
+       &none      &none   &none   &none       &none             &none     &none   &none   &kp SINGLE_QUOTE &kp BSLH
                           &none   &kp DELETE  &kp LEFT_SHIFT    &none     &none   &none
             >;
 
