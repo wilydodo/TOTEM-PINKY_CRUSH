@@ -78,6 +78,12 @@
             key-positions = <25 26>;
             layers = <0>;
         };
+
+        combo_sl_5 {
+            bindings = <&sl 5>;
+            key-positions = <30 31 32 33 34>;
+            layers = <2>;
+        };
     };
 
     keymap {
@@ -96,10 +102,10 @@
 
         Num {
             bindings = <
-       &kp GRAVE  &none   &none   &none       &kp LBKT          &kp RBKT  &none   &none   &kp MINUS  &kp EQUAL
+       &kp GRAVE  &trans  &trans  &trans      &kp LBKT          &kp RBKT  &trans  &trans  &kp MINUS  &kp EQUAL
        &hm LEFT_CONTROL N1 &hm LEFT_ALT N2 &hm LEFT_GUI N3 &mt LEFT_SHIFT N4   &kp N5            &kp N6    &hm RIGHT_SHIFT N7  &mt LEFT_GUI N8 &hm RIGHT_ALT N9 &hm LEFT_CONTROL N0
-       &none      &none   &none   &none       &none             &none     &none   &none   &kp SINGLE_QUOTE &kp BSLH
-                          &none   &kp DELETE  &kp LEFT_SHIFT    &none     &none   &none
+       &trans     &trans  &trans  &trans      &trans            &trans    &trans  &trans  &kp SINGLE_QUOTE &kp BSLH
+                          &trans  &kp DELETE  &kp LEFT_SHIFT    &trans    &trans  &trans
             >;
 
             label = "Num";
@@ -107,10 +113,10 @@
 
         Fun {
             bindings = <
-       &none      &none     &none     &none      &none          &kp PG_UP        &kp F1  &kp F2          &kp F3   &kp F4
+       &trans     &trans    &trans    &trans     &trans         &kp PG_UP        &kp F1  &kp F2          &kp F3   &kp F4
        &kp LCTRL  &kp LALT  &kp LGUI  &kp LSHFT  &kp HOME       &kp PRINTSCREEN  &kp F5  &kp F6          &kp F7   &kp F8
-       &none      &none     &none     &none      &none          &kp PAGE_DOWN    &kp F9  &kp F10         &kp F11  &kp F12 
-                            &none     &none      &kp SPACE      &bt BT_CLR_ALL   &studio_unlock &none
+       &trans     &trans    &trans    &trans     &trans         &kp PAGE_DOWN    &kp F9  &kp F10         &kp F11  &kp F12 
+                            &trans    &trans     &kp SPACE      &trans           &trans         &trans
             >;
 
             label = "Fun";
@@ -136,6 +142,17 @@
             >;
 
             display-name = "Nav2";
+        };
+
+        ble {
+            bindings = <
+       &none  &none      &none      &none      &none    &none  &none           &none           &none            &none
+       &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4 &none  &studio_unlock  &sys_reset      &soft_off        &bootloader
+       &bt BT_DISC 0 &bt BT_DISC 1 &bt BT_DISC 2 &bt BT_DISC 3 &bt BT_DISC 4 &none  &none           &none           &none            &none
+                         &trans     &bt BT_CLR &bt BT_PRV &bt BT_NXT &bt BT_CLR_ALL  &to 0
+            >;
+
+            display-name = "Ble";
         };
     };
 
