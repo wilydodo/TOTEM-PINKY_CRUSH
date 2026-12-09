@@ -1,30 +1,24 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="/docs/images/TOTEM_logo_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="/docs/images/TOTEM_logo_bright.svg">
-  <img alt="TOTEM logo font" src="/docs/images/TOTEM_logo_bright.svg">
-</picture>
+# TOTEM-PINKY_CRUSH
 
-# ZMK CONFIG FOR THE TOTEM SPLIT KEYBOARD
+<img width="1019" height="372" alt="TOTEM_PINKY-CRUSH" src="https://github.com/user-attachments/assets/624ba248-d951-4b50-941b-280fd568c12d" />
 
-[Here](https://github.com/GEIGEIGEIST/totem) you can find the hardware files and build guide.\
-[Here](https://github.com/GEIGEIGEIST/qmk-config-totem) you can find the QMK config for the TOTEM.
+TOTEM-PINKY_CRUSH는 [GEIGEIGEIST의 TOTEM](https://github.com/GEIGEIGEIST/TOTEM)을 기반으로 새끼손가락용 키를 제거한 변형판입니다.
 
-TOTEM is a 38 key column-staggered split keyboard running [ZMK](https://zmk.dev/) or [QMK](https://docs.qmk.fm/). It's meant to be used with a SEEED XIAO BLE or RP2040.
+PCB는 원본 TOTEM의 PCB 또는 별도로 제공될 커스텀 PCB를 사용할 수 있습니다. 케이스 파일은 `case` 폴더에 추가할 예정입니다.
 
+## Firmware
 
-![TOTEM layout](/docs/images/TOTEM_layout.svg)
+다음 세 가지 펌웨어 구성을 지원합니다.
 
+- 기본 모드 (Default Mode)
+- 동글 모드 (Dongle Mode)
+- 동글 + SSD1306 OLED 디스플레이 모드 (Dongle + SSD1306 OLED Mode)
 
+## Case Modifications
 
-## HOW TO USE
+다음과 같은 케이스 변형을 지원할 예정입니다.
 
-- fork this repo
-- `git clone` your repo, to create a local copy on your PC (you can use the [command line](https://www.atlassian.com/git/tutorials) or [github desktop](https://desktop.github.com/))
-- adjust the totem.keymap file (find all the keycodes on [the zmk docs pages](https://zmk.dev/docs/codes/))
-- `git push` your repo to your fork
-- on the GitHub page of your fork navigate to "Actions"
-- scroll down and unzip the `firmware.zip` archive that contains the latest firmware
-- connect the left half of the TOTEM to your PC, press reset twice
-- the keyboard should now appear as a mass storage device
-- drag'n'drop the `totem_left-seeeduino_xiao_ble-zmk.uf2` file from the archive onto the storage device
-- repeat this process with the right half and the `totem_right-seeeduino_xiao_ble-zmk.uf2` file.
+- 기본 케이스 (Standard Case)
+- 로고 제거 버전 (Logo-free Version)
+- 틸팅 버전 (Tilted Version)
+- 상단 나사 없는 인서트 조립 방식 (Top-screwless Insert Assembly)
