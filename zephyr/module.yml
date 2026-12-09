@@ -1,0 +1,5 @@
+name: zmk-keyboard-totem-pinky-crush
+
+build:
+  settings:
+    board_root: .
