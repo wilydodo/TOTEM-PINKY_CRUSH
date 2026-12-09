@@ -32,36 +32,12 @@ You can easily modify the keymap using the tools described below.
 
 ## License & Credits
 
-This repository contains hardware design files (3D-printable cases) and firmware configurations, each distributed under its respective license:
+- **TOTEM Keyboard:** GEIST ([GEIGEIGEIST/TOTEM](https://github.com/GEIGEIGEIST/TOTEM)) — CERN-OHL-P v2
+  - Modified PCB for TOTEM V2 switch compatibility, hot-swap-only support, and pinky-key removal.
+  - Modified the original ZMK firmware configuration.
+- **TOTEM Redux Case:** VOID ([Printables](https://www.printables.com/model/840146-totem-redux)) — CC BY-SA 4.0
+  - Removed the pinky-finger section and adapted the case design.
+- **ZMK Dongle Display:** Maximilian Engl ([GitHub](https://github.com/englmaxi/zmk-dongle-display)) — MIT License
+  - Used as an external ZMK module through the West manifest.
 
-- **3D Case Files (`case/`):** Licensed under **CC BY-SA 4.0** (see `LICENSES/CC-BY-SA-4.0.txt`).
-- **Firmware & Display Module (`config/`):** Licensed under the **MIT License** (see `LICENSES/MIT.txt`).
-
----
-
-### Modifications & Attribution
-
-#### 1. TOTEM Keyboard
-
-- **Original Author:** GEIST (GEIGEIGEIST)
-- **Source:** https://github.com/GEIGEIGEIST/TOTEM
-- **License:** CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P)
-- **Copyright:** Copyright (c) 2022 GEIST
-- **Modifications:** Modified the keyboard layout by removing the pinky-finger keys and updating the firmware configuration.
-- **Notice:** The original license is included in `LICENSES/CERN-OHL-P-v2.txt`.
-
-#### 2. TOTEM Redux Case
-
-- **Author:** VOID
-- **Source:** https://www.printables.com/model/840146-totem-redux
-- **Original Design:** GEIGEIGEIST/TOTEM
-- **License:** CC BY-SA 4.0 (subject to verification)
-- **Modifications:** Further modified the case geometry for the TOTEM-PINKY_CRUSH layout, including additional case variations.
-
-#### 3. ZMK Dongle Display
-
-- **Author:** Maximilian Engl (englmaxi)
-- **Source:** https://github.com/englmaxi/zmk-dongle-display
-- **License:** MIT License
-- **Copyright:** Copyright (c) 2024 Maximilian Engl
-- **Usage:** Used as an external ZMK module through the West manifest.
+See [`LICENSES/`](LICENSES/) for license texts and additional details.
