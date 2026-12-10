@@ -2,7 +2,7 @@ include:
   - board: xiao_ble//zmk
     shield: totem_left
     snippet: studio-rpc-usb-uart
-    cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y -DCONFIG_ZMK_STUDIO=y
+    cmake-args: -DCONFIG_ZMK_SPLIT_ROLE_CENTRAL=y -DCONFIG_ZMK_STUDIO=y CONFIG_ZMK_HID_REPORT_TYPE_NKRO=y
 
   - board: xiao_ble//zmk
     shield: totem_right
