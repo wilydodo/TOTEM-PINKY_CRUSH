@@ -1,7 +1,5 @@
 manifest:
   remotes:
-    - name: zmkfirmware
-      url-base: https://github.com
     - name: cormoran
       url-base: https://github.com
   projects:
@@ -33,5 +31,11 @@ manifest:
           - openthread
           - edtt
           - trusted-firmware
+    - name: zmk-feature-custom-settings
+      remote: cormoran
+      revision: main
+    - name: zmk-feature-fast-keymap
+      remote: cormoran
+      revision: main
   self:
     path: config
