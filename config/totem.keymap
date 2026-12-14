@@ -10,6 +10,9 @@
 //
 // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 
+/* 스크롤 속도 상향 (기본값 10 → 25, 필요에 따라 20~40 사이로 조절) */
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 25
+
 //#include "keys_nb.h"
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
@@ -23,6 +26,12 @@
 #define Media       4
 #define Meta        5
 #define Gameing     6
+
+/* 스크롤 가속 설정: 누르자마자 빠르게 반응하도록 단축 */
+&msc {
+    time-to-max-speed-ms = <100>; // 기본값 300ms → 100ms로 단축
+    acceleration-exponent = <1>;  // 0: 일정 속도, 1: 선형 가속, 2: 급가속
+};
 
 &mt {
     quick-tap-ms = <100>;
