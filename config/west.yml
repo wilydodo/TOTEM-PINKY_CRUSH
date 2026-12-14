@@ -1,7 +1,7 @@
 manifest:
   remotes:
     - name: cormoran
-      url-base: https://github.com
+      url-base: https://github.com/cormoran
   projects:
     - name: zmk
       remote: cormoran
@@ -31,14 +31,12 @@ manifest:
           - openthread
           - edtt
           - trusted-firmware
-    # 핵심 모듈
     - name: zmk-feature-custom-settings
       remote: cormoran
       revision: main
     - name: zmk-feature-fast-keymap
       remote: cormoran
       revision: main
-    # 매크로, 콤보, 실시간 키 입력 표시 모듈
     - name: zmk-feature-runtime-macro
       remote: cormoran
       revision: main
@@ -50,4 +48,3 @@ manifest:
       revision: main
   self:
     path: config
-
