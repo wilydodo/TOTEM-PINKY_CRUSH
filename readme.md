@@ -15,6 +15,8 @@ Three firmware configurations are available:
 - **Dongle Mode**
 - **Dongle + SSD1306 OLED Display Mode**
 
+- all firmware will includes dya studio.
+
 ## Case Modifications
 
 The following case variations are planned:
@@ -39,5 +41,6 @@ You can easily modify the keymap using the tools described below.
   - Removed the pinky-finger section and adapted the case design.
 - **ZMK Dongle Display:** Maximilian Engl ([GitHub](https://github.com/englmaxi/zmk-dongle-display)) — MIT License
   - Used as an external ZMK module through the West manifest.
+- **dya studio** cormaran ([cormoran/dya-studio](https://github.com/cormoran/dya-studio?tab=AGPL-3.0-1-ov-file)) — AGPL-3.0 License
 
 See [`LICENSES/`](LICENSES/) for license texts and additional details.
