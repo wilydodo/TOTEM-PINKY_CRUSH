@@ -31,12 +31,14 @@ manifest:
           - openthread
           - edtt
           - trusted-firmware
+    # 핵심 모듈
     - name: zmk-feature-custom-settings
       remote: cormoran
       revision: main
     - name: zmk-feature-fast-keymap
       remote: cormoran
       revision: main
+    # 매크로, 콤보, 실시간 키 입력 표시 모듈
     - name: zmk-feature-runtime-macro
       remote: cormoran
       revision: main
@@ -44,6 +46,16 @@ manifest:
       remote: cormoran
       revision: main
     - name: zmk-feature-input-stream
+      remote: cormoran
+      revision: main
+    # 연결 및 OS 자동 감지 모듈
+    - name: zmk-module-ble-management
+      remote: cormoran
+      revision: main
+    - name: zmk-feature-default-layer
+      remote: cormoran
+      revision: codex/custom-rpc-rewrite
+    - name: zmk-feature-os-detection
       remote: cormoran
       revision: main
   self:
